@@ -21,30 +21,34 @@ redirect_from:
 
 I am a Ph.D. student in the joint program between the University of Science and Technology of China (USTC) and City University of Hong Kong (CityU), jointly supervised by [Prof. Yongjun Li](https://bs.ustc.edu.cn/chinese/profile-70.html) at USTC and [Prof. Hao Peng](https://haoopeng.github.io/) at CityU.
 
-My research examines how large language models reshape scientific work, scholarly communication, and academic evaluation. Methodologically, I combine large-scale digital trace data, machine learning, and causal inference to study how emerging technologies affect knowledge production and scientific impact.
+My research examines how large language models reshape scientific work. I employ large-scale digital trace data, machine learning, and causal inference in my research.
 
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- **[Dec. 2026]** Honored to receive the NSFC Young Student Basic Research Program (PhD Students) award.
+- **[Oct. 2026]** I was honored to receive the National Scholarship for the fourth time!
 - **[May 2026]** I started the joint Ph.D. program between USTC and CityU.
-- **[Oct 2025]** I was honored to receive the National Scholarship for the third time!
-- **[Mar 2025]** Our paper on retracted papers in biomedicine was accepted by *Information Processing & Management*! 
+- **[Oct. 2025]** I was honored to receive the National Scholarship for the third time!
+- **[Mar. 2025]** Our paper on retracted papers in biomedicine was accepted by *Information Processing & Management*! 
 
 
 <span class='anchor' id='research-interests'></span>
 # 🔬 Research Interests
-generative AI and knowledge work, AI-mediated scholarly communication, causal inference, machine learning
+generative AI and knowledge work, causal inference, machine learning
 
 <span class='anchor' id='publications'></span>
 
 # 📝 Selected Working Papers
-[1] **Jiaqi Liu**, Hanbing Xue, Lizheng Wang, Yongjun Li, Yong Tan. Bridging language barriers: Causal evidence on the scholarly impact of LLM-assisted writing 
+[1] **Jiaqi Liu**, Hanbing Xue, Lizheng Wang, Yongjun Li, Yong Tan. Beyond better writing: How LLM-assisted writing shapes scholarly impact 
 
-[2] **Jiaqi Liu**, Hanbing Xue, Qianzhou Du, Yongjun Li. When LLMs help or harm scientific impact: Cognitive load pathways in academic writing
+[2] **Jiaqi Liu**, Hanbing Xue, Qianzhou Du, Yongjun Li. Not all sections are equal: LLM-assisted writing and scholarly impact
 
-[3] **Jiaqi Liu**. From structure to scrutiny: How LLM-assisted writing reshapes manuscripts and peer review
+[3] **Jiaqi Liu**. The relationship between section-specific LLM-associated vocabulary patterns and peer-review duration
 
 [4] Zhuoxian Lin, **Jiaqi Liu**\*. When textual signals lose value: Generative AI and scientific attention allocation
+
+[5] Zhuoxian Lin, **Jiaqi Liu**\*. Whose reputation matters? Author-position reputation across downloads and citations
 
 
 # 📚 Publications 
@@ -63,8 +67,9 @@ generative AI and knowledge work, AI-mediated scholarly communication, causal in
 
 <span class='anchor' id='honors-and-awards'></span>
 # 🏆 Honors and Awards
-National Scholarship (2022, 2023, 2025)
+National Scholarship (2022, 2023, 2025, 2026)
+NSFC Young Student Basic Research Program (PhD Students)
 
 <span class='anchor' id='journal-reviewer'></span>
 # 🤝 Services
-- **Reviewer for**: Research Policy; Information Processing & Management; Journal of Informetrics 
+- **Reviewer for**: Science Advances; Research Policy; Information Processing & Management; Journal of Informetrics 
