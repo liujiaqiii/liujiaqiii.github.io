@@ -42,7 +42,7 @@ generative AI and knowledge work, causal inference, machine learning
 # 📝 Selected Working Papers
 [1] **Jiaqi Liu**, Hanbing Xue, Lizheng Wang, Yongjun Li, Yong Tan. Beyond better writing: How LLM-assisted writing shapes scholarly impact 
 
-[2] **Jiaqi Liu**, Hanbing Xue, Qianzhou Du, Yongjun Li. Not all sections are equal: LLM-assisted writing and scholarly impact
+[2]  **Jiaqi Liu**, Yongjun Li, Hao Peng. Rapid expansion and uneven development of AI research community
 
 [3] **Jiaqi Liu**. The relationship between section-specific LLM-associated vocabulary patterns and peer-review duration
 
@@ -52,10 +52,12 @@ generative AI and knowledge work, causal inference, machine learning
 
 
 # 📚 Publications 
+[1] **Jiaqi Liu**, Hanbing Xue, Qianzhou Du, Yongjun Li (2027). [Not all sections are equal: LLM-assisted writing and scholarly impact.](https://doi.org/10.1016/j.joi.2026.101921) **Journal of Informetrics**.
 
-[1] **Jiaqi Liu**, Xiaoxue Wang, Xiao Liang (2025). [Bibliometric feature identification and analysis of retracted papers in biomedicine: An interpretable machine learning perspective.](https://doi.org/10.1016/j.ipm.2025.104176) **Information Processing & Management**.
+[2] **Jiaqi Liu**, Xiaoxue Wang, Xiao Liang (2025). [Bibliometric feature identification and analysis of retracted papers in biomedicine: An interpretable machine learning perspective.](https://doi.org/10.1016/j.ipm.2025.104176) **Information Processing & Management**.
 
-[2] **Jiaqi Liu**, Haitao Wen, Rong Wen, Wenjue Zhang, Yun Cui, Heng Wang (2024). [Influence mechanism of undergraduate students’ green innovation behavior: AMO perspective and multilevel empirical study.](https://doi.org/10.1108/IJSHE-02-2023-0067) **International Journal of Sustainability in Higher Education**.
+[3] **Jiaqi Liu**, Haitao Wen, Rong Wen, Wenjue Zhang, Yun Cui, Heng Wang (2024). [Influence mechanism of undergraduate students’ green innovation behavior: AMO perspective and multilevel empirical study.](https://doi.org/10.1108/IJSHE-02-2023-0067) **International Journal of Sustainability in Higher Education**.
+
 
 <span class='anchor' id='educations'></span>
 
@@ -68,6 +70,7 @@ generative AI and knowledge work, causal inference, machine learning
 <span class='anchor' id='honors-and-awards'></span>
 # 🏆 Honors and Awards
 National Scholarship (2022, 2023, 2025, 2026)
+
 NSFC Young Student Basic Research Program (PhD Students)
 
 <span class='anchor' id='journal-reviewer'></span>
